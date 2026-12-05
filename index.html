@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1026">
+<title>Kruthika's Space Quest 🚀</title>
+<style>
+:root{--ink:#f4f1ff;--mut:#a9a6d6;--cy:#3ee6d0;--or:#ff9f43;--pk:#ff5fa2;--vi:#8b6cff;--gl:rgba(255,255,255,.08);--ln:rgba(255,255,255,.16)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.45 system-ui,-apple-system,'Segoe UI','Noto Sans Kannada',Roboto,sans-serif;min-height:100vh;background:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 90px 80px,#cfe,transparent),radial-gradient(1px 1px at 150px 20px,#fff,transparent),linear-gradient(170deg,#0b1026,#1b1650 60%,#2a1457);background-size:180px 120px,180px 120px,180px 120px,100% 100%;background-attachment:fixed;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.w{max-width:760px;margin:0 auto;padding:14px}
+.top{background:linear-gradient(120deg,rgba(139,108,255,.5),rgba(255,95,162,.4));border:1px solid var(--ln);border-radius:22px;padding:14px 16px}
+.top h1{margin:0;font-size:22px}.top small{color:var(--mut)}
+.track{position:relative;height:30px;margin-top:10px;background:var(--gl);border-radius:20px;border:1px solid var(--ln)}
+.track i{position:absolute;left:0;top:0;bottom:0;border-radius:20px;background:linear-gradient(90deg,var(--cy),var(--or));transition:width .8s}
+.track b{position:absolute;top:-2px;font-size:26px;transform:translateX(-50%) rotate(45deg);transition:left .8s}
+.track span{position:absolute;right:10px;top:3px;font-size:13px}
+nav{display:flex;gap:8px;margin:12px 0}
+nav button{flex:1;padding:10px;border-radius:16px;border:1px solid var(--ln);background:var(--gl);color:var(--ink);font:700 16px inherit;cursor:pointer}
+nav button.on{background:var(--vi);border-color:var(--vi)}
+.c{background:var(--gl);border:1px solid var(--ln);border-radius:22px;padding:16px;margin-bottom:14px;backdrop-filter:blur(6px)}
+h2{margin:0 0 6px;font-size:22px}h3{margin:0 0 6px}.m{color:var(--mut)}
+.btn{background:linear-gradient(120deg,var(--or),var(--pk));color:#fff;border:0;border-radius:16px;padding:12px 20px;font:800 18px inherit;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.35)}
+.btn:active{transform:translateY(3px);box-shadow:none}.btn:disabled{opacity:.4;cursor:not-allowed}.btn.v{background:var(--vi)}
+.tm{font-size:54px;font-weight:800;text-align:center;color:var(--cy);letter-spacing:2px}
+.bar{height:12px;background:var(--gl);border-radius:9px;overflow:hidden;border:1px solid var(--ln)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),var(--or));transition:width .5s}
+.q{font-size:21px;font-weight:700;margin:6px 0 12px}
+.o{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 14px;border-radius:16px;border:2px solid var(--ln);background:var(--gl);color:var(--ink);font:600 18px inherit;cursor:pointer;transition:.15s}
+.o:hover:not(:disabled){border-color:var(--cy);transform:translateX(4px)}
+.o.ok{background:rgba(34,197,94,.3);border-color:#22c55e}.o.no{background:rgba(239,68,68,.3);border-color:#ef4444}
+.shake{animation:sh .4s}@keyframes sh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+input[type=text],input[type=password],input[type=number],textarea{width:100%;padding:11px;border-radius:14px;border:2px solid var(--ln);background:rgba(0,0,0,.25);color:var(--ink);font:inherit}
+.fb{padding:10px 14px;border-radius:14px;margin:10px 0;font-weight:700}.fb.g{background:rgba(34,197,94,.25)}.fb.r{background:rgba(239,68,68,.25)}
+.t{display:flex;gap:10px;padding:10px;border-radius:14px;background:rgba(139,108,255,.18);margin:8px 0}
+.th{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.th img{width:84px;height:84px;object-fit:cover;border-radius:12px;border:2px solid var(--ln)}
+.st{font-size:34px;text-align:center;letter-spacing:4px}
+.ch{display:inline-block;padding:4px 12px;border-radius:99px;background:var(--gl);margin:3px;font-size:14px;font-weight:700;border:1px solid var(--ln)}.ch.on{background:var(--or);color:#2a1500}
+.g7{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.dt{aspect-ratio:1;border-radius:10px;display:grid;place-items:center;font-size:12px;background:var(--gl);color:var(--mut)}.dt.s{color:#10142e;font-weight:800}
+.r{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.warn{border:2px dashed var(--or);border-radius:14px;padding:8px 12px;margin:8px 0}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0));transform:translateX(-50%);background:#fff;color:#111;padding:10px 18px;border-radius:99px;z-index:9}
+.cf{position:fixed;top:-20px;font-size:26px;animation:fl 2.6s linear forwards;pointer-events:none;z-index:8}@keyframes fl{to{transform:translateY(105vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){.cf,.shake{animation:none}}
+</style></head>
+<body><div class="w">
+<div class="top"><h1 id="hn"></h1><small id="hg"></small>
+<div class="track"><i id="ti"></i><b id="tb">🚀</b><span id="td"></span></div></div>
+<nav id="nv"></nav><main id="app"></main></div>
+<script>
+const $=s=>document.querySelector(s),KEY='kruthika-space-v1',MIN=90;
+const h=(t,a={},...c)=>{const e=document.createElement(t);for(const k in a){if(k==='class')e.className=a[k];else if(k.startsWith('on'))e[k]=a[k];else if(a[k]!=null)e.setAttribute(k,a[k])}c.flat(9).forEach(x=>e.append(x&&x.nodeType?x:document.createTextNode(x==null||x===false?'':x)));return e};
+let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+S=S||{name:'Kruthika',grade:5,xp:0,days:{},ptr:{},pin:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Storage full. Ask a parent to make a backup and clear old data.')}};
+const tk=()=>new Date().toLocaleDateString('en-CA');
+const toast=m=>{const t=h('div',{class:'toast'},m);document.body.append(t);setTimeout(()=>t.remove(),2800)};
+const party=(a=['🎉','⭐','🌟','✨','🚀'])=>{for(let i=0;i<22;i++){const c=h('div',{class:'cf'},a[i%a.length]);c.style.left=Math.random()*100+'vw';c.style.animationDelay=Math.random()*.7+'s';document.body.append(c);setTimeout(()=>c.remove(),3500)}};
+const hash=s=>{let x=7;for(const c of s)x=Math.imul(31,x)+c.charCodeAt(0)|0;return x};
+const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const shuf=(a,r)=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ri=(r,a,b)=>a+Math.floor(r()*(b-a+1));
+const PL=['🌙 Moon','🔴 Mars','🟠 Jupiter','🪐 Saturn','🔵 Uranus','🌀 Neptune','⭐ Pluto','🌌 Galaxy'];
+const SN={Maths:'➕ Maths','English':'📖 English',Kannada:'ಕ Kannada',EVS:'🌿 EVS','Fun Day':'🎲 Fun Day'};
+const SUBJ=['Fun Day','Maths','English','Kannada','EVS','Maths','Fun Day'];
+
+/* ---------- question banks ---------- */
+const Qn=(q,a,e)=>({t:'n',q,a,e});
+const G=[
+(r,d)=>{const a=ri(r,12,25+d*25),b=ri(r,3,9);return Qn(`${a} × ${b} = ?`,a*b,`${a} × ${b} = ${a*b}`)},
+(r,d)=>{const b=ri(r,3,9),c=ri(r,12,30+d*15);return Qn(`${b*c} ÷ ${b} = ?`,c,`${b} × ${c} = ${b*c}`)},
+(r,d)=>{const l=ri(r,8,14+d*3),w=ri(r,3,l-2);return Qn(`A rectangle is ${l} cm long and ${w} cm wide. What is its perimeter (in cm)?`,2*(l+w),`2 × (${l} + ${w}) = ${2*(l+w)}`)},
+(r,d)=>{const l=ri(r,6,12+d*3),w=ri(r,3,l-1);return Qn(`A rectangle is ${l} cm long and ${w} cm wide. What is its area (in sq cm)?`,l*w,`${l} × ${w} = ${l*w}`)},
+r=>{const n=ri(r,4,9),p=ri(r,6,15);return Qn(`${n} notebooks cost ₹${n*p}. What is the cost of 1 notebook (in ₹)?`,p,`${n*p} ÷ ${n} = ${p}`)},
+r=>{const k=ri(r,5,12),a=ri(r,1,k-3),b=ri(r,1,k-a-1);return Qn(`${a}/${k} + ${b}/${k} = ?/${k}. Type the top number.`,a+b,`${a} + ${b} = ${a+b}`)},
+r=>{const m=ri(r,2,9),c=ri(r,10,95);return Qn(`${m} m ${c} cm = ? cm`,m*100+c,`${m} × 100 + ${c}`)},
+r=>{const k=ri(r,2,9),g=ri(r,1,9)*50;return Qn(`${k} kg ${g} g = ? g`,k*1000+g,`${k} × 1000 + ${g}`)},
+r=>{const x=ri(r,11,89)/10,y=ri(r,11,89)/10;return Qn(`${x} + ${y} = ?`,+(x+y).toFixed(1),'Line up the decimal points.')},
+r=>{const P=[[4,6,12],[6,8,24],[3,5,15],[4,10,20],[6,9,18],[8,12,24],[9,12,36]],p=P[ri(r,0,P.length-1)];return Qn(`What is the LCM of ${p[0]} and ${p[1]}?`,p[2],'The smallest number both divide into.')},
+r=>{const s=ri(r,2,30),t=ri(r,3,12);return Qn(`Find the next number: ${s}, ${s+t}, ${s+2*t}, ${s+3*t}, ?`,s+4*t,`Add ${t} each time.`)},
+r=>{const n=ri(r,11000,98999);return Qn(`What is the sum of the digits of ${n}?`,String(n).split('').reduce((a,b)=>a+ +b,0),'Add every digit.')}];
+const EN=['Choose the noun: The lion roared loudly.|lion|roared|loudly|The','Opposite of "ancient"|modern|old|tiny|dull','Plural of "child"|children|childs|childes|childrens','Past tense of "swim"|swam|swimmed|swum|swims','Choose the adjective: She wore a beautiful dress.|beautiful|wore|She|dress','Synonym of "happy"|joyful|angry|sleepy|slow','Which is a proper noun?|Bengaluru|city|river|mountain','She ___ to school every day.|goes|go|going|gone','Correct spelling:|necessary|neccessary|necesary|nessesary','A group of fish is called a ___|school|herd|pack|flock','Opposite of "brave"|cowardly|bold|strong|kind','Which word is an adverb? He ran quickly.|quickly|ran|He|He ran','Plural of "leaf"|leaves|leafs|leafes|leavs','There are ___ apples in the basket.|many|much|a|an','Which sentence is correct?|I have been to Mysuru.|I has been to Mysuru.|I have being to Mysuru.|I are been to Mysuru.','Synonym of "big"|huge|tiny|thin|short','Antonym of "victory"|defeat|win|prize|game','A person who writes books is an ___|author|painter|baker|pilot'];
+const EV=['Which gas do plants take in to make food?|Carbon dioxide|Oxygen|Nitrogen|Helium','Which part of a plant absorbs water?|Roots|Leaves|Flowers|Fruits','Animals that eat only plants are called|Herbivores|Carnivores|Omnivores|Decomposers','Which is a source of light?|The Sun|The Moon|A mirror|A book','Water turning into vapour is called|Evaporation|Condensation|Freezing|Melting','Which organ helps us breathe?|Lungs|Heart|Stomach|Kidneys','Which is the largest planet?|Jupiter|Earth|Mars|Venus','Bengaluru is in which state?|Karnataka|Kerala|Tamil Nadu|Goa','Which vitamin do we get from sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin K','Which is a renewable source of energy?|Solar energy|Coal|Petrol|Diesel','Bees help plants by|pollination|making soil|giving shade|cutting leaves','The national bird of India is the|Peacock|Parrot|Sparrow|Eagle','Which nutrient helps build muscles?|Protein|Sugar|Salt|Water','Which is the longest river in India?|Ganga|Kaveri|Yamuna|Krishna','Which of these is a living thing?|A mango tree|A stone|A chair|A cloud'];
+const V='ನೀರು=water,ಹಣ್ಣು=fruit,ಮನೆ=house,ಶಾಲೆ=school,ಪುಸ್ತಕ=book,ಹೂವು=flower,ಮರ=tree,ಹಾಲು=milk,ಅಮ್ಮ=mother,ಅಪ್ಪ=father,ಸೂರ್ಯ=sun,ಚಂದ್ರ=moon,ನಾಯಿ=dog,ಬೆಕ್ಕು=cat,ಹಸು=cow,ಆನೆ=elephant,ಕೈ=hand,ಕಣ್ಣು=eye,ಬಾಗಿಲು=door,ಹಕ್ಕಿ=bird,ಮೀನು=fish,ಅನ್ನ=rice,ಒಂದು=one,ಎರಡು=two,ಮೂರು=three,ನಾಲ್ಕು=four,ಐದು=five,ಆರು=six,ಏಳು=seven,ಎಂಟು=eight,ಒಂಬತ್ತು=nine,ಹತ್ತು=ten'.split(',');
+const NB={Maths:['Write the multiplication table of 7 and 8 up to 12 and find 3 patterns.','Make 3 word problems of your own using ₹ and solve them.','Draw a rectangle on graph paper. Find its perimeter and area.','Solve 5 sums of 3-digit × 1-digit with full steps.','Draw 1/2, 1/3 and 1/4 of a circle and shade them.'],English:['Write a 6-line paragraph about your favourite festival.','Write a letter to a friend about your weekend.','Write 5 new words from a story book with meanings and sentences.','Rewrite 5 sentences of your choice in the past tense.','Write a 5-line story about a talking tree.'],Kannada:['ನಿಮ್ಮ ಕುಟುಂಬದ ಬಗ್ಗೆ 5 ವಾಕ್ಯ ಬರೆಯಿರಿ. (5 sentences about your family)','Write 10 Kannada words in script and draw their pictures.','Copy the Kannada letters ಅ to ಔ neatly 2 times.','ನಿಮ್ಮ ಇಷ್ಟದ ಹಣ್ಣಿನ ಬಗ್ಗೆ 4 ಸಾಲು ಬರೆಯಿರಿ. (4 lines about your favourite fruit)'],EVS:['Draw and label the parts of a plant.','Write 5 ways to save water at home.','Draw the water cycle with arrows.','Make a food chain with 4 living things.','List 5 things at home made of plastic, metal or wood.'],'Fun Day':['Draw your dream spaceship and label its parts.','Read 2 pages of a book and write 3 lines about it.','Teach someone at home something new and write what you taught.','Solve a riddle or Sudoku and paste it in your notebook.']};
+
+function mk(k,sub){const r=rng(hash(k+S.grade)),d=Math.max(1,S.grade-4);S.ptr=S.ptr||{};
+  const take=(key,arr,n)=>{const o=shuf(arr.map((_,i)=>i),rng(hash(key+S.grade))),p=S.ptr[key]||0;S.ptr[key]=p+n;return Array.from({length:n},(_,i)=>arr[o[(p+i)%arr.length]])};
+  const mcq=s=>{const p=s.split('|'),o=shuf(p.slice(1),r);return{t:'m',q:p[0],o,a:o.indexOf(p[1]),e:'Answer: '+p[1]}};
+  const maths=n=>shuf(G.map((_,i)=>i),r).slice(0,n).map(i=>G[i](r,d));
+  const kan=n=>take('kn',V,n).map(p=>{const[kn,en]=p.split('='),dr=r()<.5,ot=shuf(V.filter(x=>x!==p),r).slice(0,3).map(x=>x.split('=')),o=shuf([...ot.map(x=>x[dr?1:0]),dr?en:kn],r);return{t:'m',q:dr?`What does ${kn} mean in English?`:`Which is the Kannada word for "${en}"?`,o,a:o.indexOf(dr?en:kn),e:'Answer: '+kn+' = '+en}});
+  const qs=sub==='Maths'?maths(8):sub==='English'?take('en',EN,8).map(mcq):sub==='EVS'?take('ev',EV,8).map(mcq):sub==='Kannada'?kan(8):[...maths(3),...take('en',EN,2).map(mcq),...take('ev',EV,2).map(mcq),...kan(1)];
+  return{grade:S.grade,subject:sub,qs,tasks:shuf(NB[sub].slice(),r).slice(0,2),ans:[],cur:0,photos:[],leaves:0}}
+
+/* ---------- helpers ---------- */
+const level=()=>Math.floor(S.xp/120);
+const done=d=>d&&d.submitted;
+function streak(){let n=0,d=new Date();if(!done(S.days[tk()]))d.setDate(d.getDate()-1);for(;;){if(done(S.days[d.toLocaleDateString('en-CA')])){n++;d.setDate(d.getDate()-1)}else break}return n}
+const sc=d=>d.ans.filter(a=>a.ok).length;
+let tab='today',busy=false,tmr,unlocked=false,upConf=false;
+function head(){const p=S.xp%120/120*100;$('#hn').textContent='Hi '+S.name+'! 🌈';$('#hg').textContent='Class '+S.grade+' • CBSE • 🔥 '+streak()+'-day streak • '+S.xp+' XP';$('#ti').style.width=p+'%';$('#tb').style.left=Math.max(4,Math.min(96,p))+'%';$('#td').textContent='Next stop: '+PL[Math.min(level(),PL.length-1)]}
+function nav(){const n=$('#nv');n.textContent='';[['today','🚀 Today'],['progress','🏆 Progress'],['parent','👪 Parent']].forEach(([k,l])=>n.append(h('button',{class:tab===k?'on':'',onclick:()=>{tab=k;unlocked=false;upConf=false;draw()}},l)))}
+function draw(){clearInterval(tmr);head();nav();const a=$('#app');a.textContent='';a.append(tab==='today'?today():tab==='progress'?progress():parent())}
+function shrink(f){return new Promise(r=>{const i=new Image();i.onload=()=>{const s=Math.min(1,800/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);r(c.toDataURL('image/jpeg',.55))};i.src=URL.createObjectURL(f)})}
+document.addEventListener('visibilitychange',()=>{const d=S.days[tk()];if(d&&d.startAt&&!d.submitted&&Date.now()<d.startAt+MIN*6e4){if(document.hidden){d.leaves=(d.leaves||0)+1;save()}else if(tab==='today')draw()}});
+
+/* ---------- TODAY ---------- */
+function today(){const k=tk(),sub=SUBJ[new Date().getDay()],d=S.days[k],b=h('div');
+  if(!d){b.append(h('div',{class:'c'},h('h2','Today’s mission: '+SN[sub]),h('p',{class:'m'},'8 quiz questions that are checked instantly + 2 notebook missions. You get 90 minutes. Keep your notebook and pencil ready! ✏️'),h('button',{class:'btn',onclick:()=>{S.days[k]=mk(k,sub);save();draw()}},'🚀 Launch today’s mission')));return b}
+  if(d.submitted)return finish(d,b);
+  if(!d.startAt){b.append(h('div',{class:'c'},h('h2',SN[d.subject]+' mission ready!'),h('p',{class:'m'},'Once you press start, the 90‑minute clock cannot be paused. Finish the quiz, do the notebook work, upload photos, then submit when the clock ends.'),h('button',{class:'btn v',onclick:()=>{d.startAt=Date.now();save();draw()}},'▶ Start my 90 minutes')));return b}
+  const end=d.startAt+MIN*6e4,big=h('div',{class:'tm'}),fill=h('i'),msg=h('div',{class:'m',style:'text-align:center'}),sub2=h('button',{class:'btn',onclick:()=>submit(k)},'✅ Submit my mission');
+  const tick=()=>{const l=Math.max(0,end-Date.now());big.textContent=String(Math.floor(l/6e4)).padStart(2,'0')+':'+String(Math.floor(l%6e4/1e3)).padStart(2,'0');fill.style.width=(100-l/(MIN*6e4)*100)+'%';
+    const q=d.cur>=d.qs.length,p=d.photos.length>0;sub2.disabled=!(l===0&&q&&p);msg.textContent=l>0?'Keep exploring, '+S.name+'! Submit unlocks when the clock ends. 💪':!q?'Time is up. Finish your quiz to submit.':!p?'Time is up. Upload a photo of your notebook work.':'Mission time complete! Submit now 🎉'};
+  tick();tmr=setInterval(tick,1000);
+  b.append(h('div',{class:'c'},big,h('div',{class:'bar'},fill),msg),quizCard(d));
+  if(d.cur>=d.qs.length)b.append(h('div',{class:'c'},h('h2','📓 Notebook missions'),d.tasks.map((t,i)=>h('div',{class:'t'},h('b',{},'#'+(i+1)),h('div',{},t))),
+    d.leaves>0?h('div',{class:'warn'},'👀 You left this page '+d.leaves+' time(s). Stay focused!'):null,
+    h('p',{class:'m'},'Do these in your notebook, then upload clear photos (tap a photo to remove it).'),
+    h('input',{type:'file',accept:'image/*',multiple:'multiple',onchange:async e=>{for(const f of e.target.files)d.photos.push(await shrink(f));save();draw()}}),
+    h('div',{class:'th'},d.photos.map((p,i)=>h('img',{src:p,alt:'work '+(i+1),onclick:()=>{d.photos.splice(i,1);save();draw()}}))),sub2));
+  return b}
+
+function quizCard(d){const n=d.qs.length;
+  if(d.cur>=n)return h('div',{class:'c'},h('h3','🎯 Quiz done: '+sc(d)+' / '+n),h('p',{class:'m'},'Great! Now complete your notebook missions below.'));
+  const i=d.cur,q=d.qs[i],a=d.ans[i],c=h('div',{class:'c'},h('div',{class:'r'},h('b',{},'Question '+(i+1)+' of '+n),h('span',{class:'m',style:'margin-left:auto'},'⛽ Fuel '+sc(d)+'/'+n)),h('div',{class:'bar',style:'margin:8px 0'},h('i',{style:'width:'+(i/n*100)+'%'})),h('div',{class:'q'},q.q));
+  const ans=v=>{const ok=q.t==='m'?v===q.a:Math.abs(parseFloat(v)-q.a)<.01;d.ans[i]={v,ok};if(ok){S.xp+=5;party(['⭐','✨'])}save();draw();if(!ok)document.querySelector('.c .q')&&document.querySelector('.c .q').parentNode.classList.add('shake')};
+  if(q.t==='m')q.o.forEach((o,j)=>c.append(h('button',{class:'o'+(a?(j===q.a?' ok':j===a.v?' no':''):''),disabled:a?'disabled':null,onclick:()=>ans(j)},o)));
+  else{const inp=h('input',{type:'number',step:'any',inputmode:'decimal',placeholder:'Type your answer',disabled:a?'disabled':null,value:a?a.v:''});c.append(inp);if(!a)c.append(h('div',{style:'margin-top:10px'},h('button',{class:'btn v',onclick:()=>inp.value!==''?ans(inp.value):toast('Type an answer first')},'Check ✔')))}
+  if(a){c.append(h('div',{class:'fb '+(a.ok?'g':'r')},a.ok?'✅ Correct! +5 XP':'❌ Not quite. '+(q.e||'')),h('div',{class:'m'},a.ok?(q.t==='n'?q.e:''):''),h('div',{style:'margin-top:10px'},h('button',{class:'btn',onclick:()=>{d.cur++;save();draw()}},i+1<n?'Next ➜':'Finish quiz 🏁')))}
+  return c}
+
+function submit(k){const d=S.days[k],p=sc(d)/d.qs.length;d.submitted=true;d.photos=d.photos.slice(0,2);d.stars=p>=.9?5:p>=.75?4:p>=.6?3:p>=.4?2:1;S.xp+=20;save();party();draw()}
+function finish(d,b){const n=d.qs.length;
+  b.append(h('div',{class:'c'},h('h2','🎉 Mission complete!'),h('div',{class:'st'},'⭐'.repeat(d.stars)),h('p',{style:'text-align:center;font-size:24px;font-weight:800'},'Quiz: '+sc(d)+' / '+n),
+    h('p',{},d.stars>=4?'Superstar work, '+S.name+'! ಶಹಬ್ಬಾಸ್! 🌟':d.stars>=3?'Good job! A little more practice and you will shine. 💫':'You finished, and that is what counts. Revise the tricky ones tomorrow! 🌱'),
+    h('div',{class:'m'},d.parent?'Notebook marks from parent: '+'⭐'.repeat(d.parent.stars)+(d.parent.comment?' “'+d.parent.comment+'”':''):'📓 Your notebook work is waiting for a parent to check.')),
+    h('div',{class:'c'},h('h3','🔍 Review your answers'),d.qs.map((q,i)=>h('div',{style:'padding:6px 0;border-bottom:1px solid var(--ln)'},(d.ans[i].ok?'✅ ':'❌ ')+q.q+' ',h('b',{},d.ans[i].ok?'':(q.t==='m'?q.o[q.a]:q.a))))),
+    h('div',{class:'c m'},'See you tomorrow for a brand new mission! 🌙'));return b}
+
+/* ---------- PROGRESS ---------- */
+function progress(){const b=h('div'),ds=Object.entries(S.days).filter(([,d])=>d.submitted).sort(),col=d=>{const p=sc(d)/d.qs.length;return p>=.8?'#3ee6a8':p>=.6?'#ffc857':'#ff7a7a'};
+  b.append(h('div',{class:'c'},h('h2','My space journey'),h('div',{class:'r'},[['📅',ds.length,'missions'],['🔥',streak(),'streak'],['⭐',ds.reduce((a,[,d])=>a+d.stars,0),'stars'],['🪐',PL[Math.min(level(),PL.length-1)].split(' ')[1],'next stop']].map(([i,v,l])=>h('div',{style:'flex:1;text-align:center;min-width:70px'},h('div',{style:'font-size:26px'},i),h('b',{style:'font-size:20px'},v),h('div',{class:'m',style:'font-size:13px'},l))))));
+  const g=h('div',{class:'g7'});for(let i=27;i>=0;i--){const dt=new Date();dt.setDate(dt.getDate()-i);const k=dt.toLocaleDateString('en-CA'),d=S.days[k],ok=done(d);g.append(h('div',{class:'dt'+(ok?' s':''),title:k,style:ok?'background:'+col(d):''},dt.getDate()))}
+  b.append(h('div',{class:'c'},h('h3','Last 28 days'),g));
+  const sb={};ds.forEach(([,d])=>{(sb[d.subject]=sb[d.subject]||[]).push(sc(d)/d.qs.length)});
+  b.append(h('div',{class:'c'},h('h3','Subject power 💪'),Object.keys(sb).length?Object.entries(sb).map(([s,a])=>{const v=Math.round(a.reduce((x,y)=>x+y,0)/a.length*100);return h('div',{style:'margin:8px 0'},h('div',{class:'r'},h('b',{},SN[s]),h('span',{class:'m',style:'margin-left:auto'},v+'%')),h('div',{class:'bar'},h('i',{style:'width:'+v+'%'})))}):h('p',{class:'m'},'Finish a mission to see your power!')));
+  const bd=[['🌱','First mission',ds.length>=1],['🔥','3-day streak',streak()>=3],['🦸','7-day streak',streak()>=7],['💯','Perfect quiz',ds.some(([,d])=>sc(d)===d.qs.length)],['📚','10 missions',ds.length>=10],['🌙','Reached Moon',level()>=1],['🔴','Reached Mars',level()>=2]];
+  b.append(h('div',{class:'c'},h('h3','Badges'),bd.map(([i,n,ok])=>h('span',{class:'ch'+(ok?' on':''),style:ok?'':'opacity:.5'},(ok?i:'🔒')+' '+n))));
+  b.append(h('div',{class:'c'},h('h3','Mission diary'),ds.length?ds.slice().reverse().slice(0,20).map(([k,d])=>h('div',{style:'padding:6px 0;border-bottom:1px solid var(--ln)'},h('b',{},k+' • '+SN[d.subject]+' • Class '+d.grade),h('div',{class:'m'},'Quiz '+sc(d)+'/'+d.qs.length+' • '+'⭐'.repeat(d.stars)+(d.parent?' • Notebook '+'⭐'.repeat(d.parent.stars)+' '+(d.parent.comment||''):'')))):h('p',{class:'m'},'Your story starts today!')));
+  return b}
+
+/* ---------- PARENT ---------- */
+function parent(){const b=h('div');
+  if(!unlocked){const inp=h('input',{type:'password',inputmode:'numeric',placeholder:S.pin?'Enter parent PIN':'Create a PIN (4+ digits)'});
+    b.append(h('div',{class:'c'},h('h2','👪 Parent corner'),inp,h('div',{style:'margin-top:10px'},h('button',{class:'btn v',onclick:()=>{if(!S.pin){if(inp.value.length>=4){S.pin=inp.value;save();unlocked=true;draw()}else toast('Use at least 4 digits')}else if(inp.value===S.pin){unlocked=true;draw()}else toast('Wrong PIN')}},S.pin?'Unlock':'Set PIN')),S.pin?null:h('p',{class:'m'},'Choose a PIN so Kruthika cannot change marks.')));return b}
+  const k=tk(),td=S.days[k],pend=Object.entries(S.days).filter(([,d])=>d.submitted&&!d.parent).sort().reverse().slice(0,7);
+  b.append(h('div',{class:'c'},h('h2','📓 Check notebook work'),pend.length?pend.map(([dk,d])=>{let st=0;const cm=h('input',{type:'text',placeholder:'Comment (optional)'}),row=h('div',{class:'r'},[1,2,3,4,5].map(n=>h('button',{class:'ch',onclick:e=>{st=n;[...row.children].forEach((x,i)=>x.classList.toggle('on',i<n))}},'⭐')));
+    return h('div',{style:'padding:10px 0;border-bottom:1px solid var(--ln)'},h('b',{},dk+' • '+SN[d.subject]),h('div',{class:'m'},d.tasks.join(' | ')),h('div',{class:'th'},d.photos.map(p=>h('img',{src:p,alt:'work'}))),row,cm,h('div',{style:'margin-top:8px'},h('button',{class:'btn v',onclick:()=>{if(!st)return toast('Pick the stars');d.parent={stars:st,comment:cm.value.trim()};S.xp+=st*4;save();toast('Saved!');draw()}},'Save marks')))}):h('p',{class:'m'},'Nothing waiting. 🎉')));
+  b.append(h('div',{class:'c'},h('h3','Today'),td&&td.startAt&&!td.submitted?h('div',{},h('p',{class:'m'},'Times she left the page: '+(td.leaves||0)),h('button',{class:'btn',onclick:()=>{td.startAt=Date.now()-MIN*6e4;save();toast('Timer ended for today');draw()}},'⏱ End timer now')):h('p',{class:'m'},'No active mission.')));
+  b.append(h('div',{class:'c'},h('h3','Settings'),h('label',{},'Student name'),h('input',{type:'text',value:S.name,onchange:e=>{S.name=e.target.value.trim()||'Kruthika';save();head()}}),h('div',{style:'margin-top:10px'},h('button',{class:'btn v',onclick:()=>{S.pin='';unlocked=false;save();draw()}},'Change PIN'))));
+  b.append(h('div',{class:'c'},h('h3','🎓 New school year'),h('p',{class:'m'},'Class '+S.grade+' history stays saved. XP carries forward and questions get harder.'),upConf?h('div',{class:'r'},h('button',{class:'btn v',onclick:()=>{S.grade++;S.ptr={};upConf=false;save();draw();party()}},'Yes, move to Class '+(S.grade+1)),h('button',{class:'btn',onclick:()=>{upConf=false;draw()}},'Cancel')):h('button',{class:'btn v',onclick:()=>{upConf=true;draw()}},'Move to Class '+(S.grade+1))));
+  b.append(h('div',{class:'c'},h('h3','💾 Backup (to move to a new phone)'),h('p',{class:'m'},'Progress is saved on this device only.'),h('div',{class:'r'},h('button',{class:'btn v',onclick:()=>{const a=h('a',{href:URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),download:'kruthika-backup-'+tk()+'.json'});document.body.append(a);a.click();a.remove()}},'Download backup'),h('input',{type:'file',accept:'.json',onchange:e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const o=JSON.parse(t);if(!o.days)throw 0;S=o;save();toast('Restored!');draw()}catch(x){toast('That file is not a valid backup')}})}}))));
+  return b}
+(function prune(){const c=new Date();c.setDate(c.getDate()-21);const lim=c.toLocaleDateString('en-CA');for(const k in S.days)if(k<lim&&S.days[k].photos)S.days[k].photos=[]})();
+draw();
+</script></body></html>
